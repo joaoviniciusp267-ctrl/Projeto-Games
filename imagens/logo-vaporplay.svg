@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="220" height="54" viewBox="0 0 220 54">
+  <rect width="220" height="54" rx="6" fill="#171a21"/>
+  <circle cx="28" cy="27" r="16" fill="none" stroke="#66c0f4" stroke-width="3"/>
+  <polygon points="23,18 37,27 23,36" fill="#66c0f4"/>
+  <text x="54" y="34" font-family="Verdana, sans-serif" font-size="22" font-weight="bold" fill="#c7d5e0">VAPORPLAY</text>
+</svg>
