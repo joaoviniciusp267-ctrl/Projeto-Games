@@ -1,0 +1,229 @@
+@import url("https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Merriweather:ital,wght@0,400;0,700;1,400&display=swap");
+
+/* Tema alternativo claro/editorial aplicado ao mesmo HTML */
+body {
+  font-family: "Merriweather", Georgia, serif;
+  font-size: 16px;
+  line-height: 1.7;
+  color: #222222;
+  background-color: #f4efe6;
+  background-image: url("imagens/fundo-grid.png");
+  background-repeat: repeat;
+  background-position: center top;
+  background-attachment: scroll;
+}
+
+h1, h2, h3 {
+  font-family: "Cinzel", Georgia, serif;
+  letter-spacing: 1px;
+  color: #4a1c1c;
+}
+
+h1 {
+  font-size: 2.1rem;
+  text-transform: uppercase;
+  text-align: center;
+}
+
+h2 {
+  font-size: 1.45rem;
+  color: rgb(139, 38, 53);
+  border-bottom: 2px solid #c9a227;
+}
+
+h3 {
+  font-size: 1.15rem;
+  color: darkslategray;
+}
+
+p {
+  font-size: 1rem;
+  text-align: justify;
+}
+
+hr {
+  border: 1px solid #c9a227;
+}
+
+#cabecalho {
+  background-color: #fdfbf7;
+  background-image: linear-gradient(90deg, #f4efe6, rgb(235, 224, 204), #f4efe6);
+  text-align: center;
+  border-bottom: 3px solid #8b2635;
+}
+
+#menu-principal {
+  background-color: #4a1c1c;
+  text-align: center;
+  font-size: 15px;
+  font-weight: bold;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+#menu-secoes {
+  background-color: rgb(235, 224, 204);
+  text-align: center;
+  font-size: 14px;
+  border-bottom: 1px solid #8b2635;
+}
+
+#rodape {
+  background-color: #2e1515;
+  background-image: linear-gradient(180deg, #4a1c1c, #2e1515);
+  text-align: center;
+  font-size: 0.9rem;
+  color: #f4efe6;
+  border-top: 3px solid #c9a227;
+}
+
+a:link {
+  color: #8b2635;
+  text-decoration: underline;
+}
+
+a:visited {
+  color: #5c3a21;
+}
+
+a:focus {
+  color: navy;
+  text-decoration: underline;
+}
+
+a:hover {
+  color: crimson;
+  text-decoration: none;
+}
+
+a:active {
+  color: rgb(180, 120, 10);
+}
+
+#menu-principal a:link,
+#menu-principal a:visited,
+#rodape a:link,
+#rodape a:visited {
+  color: #fdfbf7;
+  text-decoration: none;
+}
+
+.destaque {
+  background-color: #fdfbf7;
+  border-left: 4px solid #8b2635;
+  font-style: italic;
+}
+
+.subtitulo-secao {
+  font-size: 0.95rem;
+  font-style: italic;
+  color: dimgray;
+  letter-spacing: 0.4px;
+}
+
+.preco-promocao {
+  color: darkgreen;
+  font-weight: bold;
+  font-size: 1.05rem;
+}
+
+.selo-novo {
+  color: #8b2635;
+  font-weight: bold;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.nota-alta {
+  color: darkgreen;
+  font-weight: bold;
+}
+
+.link-topo {
+  font-size: 14px;
+  font-weight: bold;
+  text-transform: uppercase;
+  letter-spacing: 0.8px;
+}
+
+.logo-portal {
+  width: 220px;
+  height: auto;
+}
+
+.banner-capa {
+  width: 85%;
+  height: auto;
+  border: 2px solid #8b2635;
+}
+
+.capa-jogo {
+  width: 320px;
+  height: auto;
+  border: 2px solid #c9a227;
+}
+
+.miniatura-tabela {
+  width: 110px;
+  height: auto;
+  border: 1px solid #8b2635;
+}
+
+.lista-jogos {
+  list-style-type: circle;
+}
+
+.lista-personalizada {
+  list-style-image: url("imagens/marcador-play.png");
+}
+
+.lista-ranking {
+  list-style-type: decimal-leading-zero;
+}
+
+table {
+  width: 92%;
+  background-color: white;
+  border: 2px solid #8b2635;
+}
+
+.tabela-colapsada {
+  border-collapse: collapse;
+}
+
+.tabela-separada {
+  border-collapse: separate;
+  border-spacing: 6px;
+}
+
+th, td {
+  border: 1px solid #c9a227;
+  text-align: left;
+  vertical-align: middle;
+}
+
+th {
+  background-color: #8b2635;
+  background-image: linear-gradient(180deg, #8b2635, #5e1822);
+  color: white;
+  font-family: "Cinzel", serif;
+  font-size: 0.9rem;
+  text-transform: uppercase;
+  text-align: center;
+}
+
+tbody tr:nth-child(odd) {
+  background-color: #fdfbf7;
+}
+
+tbody tr:nth-child(even) {
+  background-color: rgb(244, 235, 220);
+}
+
+.celula-centralizada {
+  text-align: center;
+}
+
+.celula-topo {
+  vertical-align: top;
+}

@@ -1,0 +1,230 @@
+@import url("https://fonts.googleapis.com/css2?family=Orbitron:wght@600;700&family=Source+Sans+3:ital,wght@0,400;0,700;1,400&display=swap");
+
+/* Heranca global e imagem de fundo fixa */
+body {
+  font-family: "Source Sans 3", Verdana, Arial, sans-serif;
+  font-size: 16px;
+  line-height: 1.6;
+  color: #c7d5e0;
+  background-color: #1b2838;
+  background-image: url("imagens/fundo-grid.png");
+  background-repeat: repeat;
+  background-position: top left;
+  background-attachment: fixed;
+}
+
+/* Seletores agrupados para titulos */
+h1, h2, h3 {
+  font-family: "Orbitron", "Trebuchet MS", sans-serif;
+  letter-spacing: 1.2px;
+  color: #ffffff;
+}
+
+h1 {
+  font-size: 2.2rem;
+  text-transform: uppercase;
+  text-align: center;
+}
+
+h2 {
+  font-size: 1.5rem;
+  color: #66c0f4;
+  border-bottom: 2px solid #2a475e;
+}
+
+h3 {
+  font-size: 1.15rem;
+  color: aliceblue;
+}
+
+p {
+  font-size: 1rem;
+  text-align: left;
+}
+
+hr {
+  border: 1px solid #2a475e;
+}
+
+/* IDs estruturais */
+#cabecalho {
+  background-color: #171a21;
+  background-image: linear-gradient(90deg, #171a21, rgb(27, 40, 56), #171a21);
+  text-align: center;
+  border-bottom: 3px solid #66c0f4;
+}
+
+#menu-principal {
+  background-color: rgb(23, 26, 33);
+  text-align: center;
+  font-size: 15px;
+  font-weight: bold;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  border-bottom: 1px solid #2a475e;
+}
+
+#menu-secoes {
+  background-color: #213245;
+  text-align: center;
+  font-size: 14px;
+  border-bottom: 1px solid steelblue;
+}
+
+#rodape {
+  background-color: #171a21;
+  background-image: linear-gradient(180deg, rgb(23, 26, 33), #0e141b);
+  text-align: center;
+  font-size: 0.9rem;
+  color: silver;
+  border-top: 2px solid #66c0f4;
+}
+
+/* Pseudoclasses de links na ordem LVFHA */
+a:link {
+  color: #66c0f4;
+  text-decoration: none;
+}
+
+a:visited {
+  color: #9ecae1;
+}
+
+a:focus {
+  color: gold;
+  text-decoration: underline;
+}
+
+a:hover {
+  color: white;
+  text-decoration: underline;
+}
+
+a:active {
+  color: rgb(164, 208, 7);
+}
+
+/* Classes distintas e cascata */
+.destaque {
+  background-color: rgb(26, 44, 62);
+  border-left: 4px solid #66c0f4;
+  font-style: italic;
+}
+
+.subtitulo-secao {
+  font-size: 0.95rem;
+  font-style: italic;
+  color: silver;
+  letter-spacing: 0.5px;
+}
+
+.preco-promocao {
+  color: rgb(164, 208, 7);
+  font-weight: bold;
+  font-size: 1.05rem;
+}
+
+.selo-novo {
+  color: gold;
+  font-weight: bold;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.nota-alta {
+  color: limegreen;
+  font-weight: bold;
+}
+
+.link-topo {
+  font-size: 14px;
+  font-weight: bold;
+  text-transform: uppercase;
+  letter-spacing: 0.8px;
+}
+
+/* Imagens com proporcao preservada */
+.logo-portal {
+  width: 220px;
+  height: auto;
+}
+
+.banner-capa {
+  width: 85%;
+  height: auto;
+  border: 2px solid #66c0f4;
+}
+
+.capa-jogo {
+  width: 320px;
+  height: auto;
+  border: 2px solid #2a475e;
+}
+
+.miniatura-tabela {
+  width: 110px;
+  height: auto;
+  border: 1px solid #66c0f4;
+}
+
+/* Listas */
+.lista-jogos {
+  list-style-type: square;
+}
+
+.lista-personalizada {
+  list-style-image: url("imagens/marcador-play.png");
+}
+
+.lista-ranking {
+  list-style-type: upper-roman;
+}
+
+/* Tabelas */
+table {
+  width: 92%;
+  background-color: #16202d;
+  border: 2px solid #66c0f4;
+}
+
+.tabela-colapsada {
+  border-collapse: collapse;
+}
+
+.tabela-separada {
+  border-collapse: separate;
+  border-spacing: 6px;
+}
+
+th, td {
+  border: 1px solid #2a475e;
+  text-align: left;
+  vertical-align: middle;
+}
+
+th {
+  background-color: #2a475e;
+  background-image: linear-gradient(180deg, #2a475e, #1b2838);
+  color: white;
+  font-family: "Orbitron", sans-serif;
+  font-size: 0.9rem;
+  text-transform: uppercase;
+  letter-spacing: 0.8px;
+  text-align: center;
+}
+
+tbody tr:nth-child(odd) {
+  background-color: #1b2838;
+}
+
+tbody tr:nth-child(even) {
+  background-color: rgb(32, 48, 66);
+}
+
+.celula-centralizada {
+  text-align: center;
+}
+
+.celula-topo {
+  vertical-align: top;
+}

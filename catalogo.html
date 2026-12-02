@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Catálogo de Jogos &mdash; VaporPlay</title>
+  <link rel="icon" href="imagens/favicon.ico" type="image/x-icon">
+  <link rel="stylesheet" href="estilos.css">
+</head>
+<body id="topo">
+  <!-- Cabecalho compartilhado -->
+  <header id="cabecalho">
+    <p>
+      <a href="index.html">
+        <img src="imagens/logo-vaporplay.svg" alt="Logotipo oficial do portal VaporPlay" class="logo-portal">
+      </a>
+    </p>
+    <h1>Catálogo Completo de Jogos</h1>
+    <p class="subtitulo-secao">Explore títulos em destaque, compare notas e encontre sua próxima aventura.</p>
+  </header>
+
+  <nav id="menu-principal">
+    <p>
+      <a href="index.html">Início</a> |
+      <a href="catalogo.html">Catálogo</a> |
+      <a href="lancamentos.html">Lançamentos</a> |
+      <a href="comunidade.html">Comunidade</a> |
+      <a href="sobre.html">Sobre</a>
+    </p>
+  </nav>
+
+  <nav id="menu-secoes">
+    <p>
+      Nesta página:
+      <a href="#ofertas">Tabela de Ofertas</a> &bull;
+      <a href="#galeria">Galeria em Destaque</a> &bull;
+      <a href="#generos">Gêneros &amp; Subgêneros</a>
+    </p>
+  </nav>
+
+  <main>
+    <section id="ofertas">
+      <h2>Tabela de Ofertas e Avaliações</h2>
+      <p>
+        Confira abaixo os <strong>6 jogos mais procurados</strong> do nosso catálogo. Todas as notas refletem a média
+        das avaliações da <em>comunidade verificada</em>.
+      </p>
+
+      <!-- Tabela 1: 6 linhas de dados e 5 colunas, borda colapsada, imagens e links em celulas -->
+      <table class="tabela-colapsada">
+        <thead>
+          <tr>
+            <th>Capa</th>
+            <th>Título</th>
+            <th>Gênero</th>
+            <th>Nota</th>
+            <th>Preço</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td class="celula-centralizada">
+              <img src="imagens/jogo-cyber-odyssey.jpg" alt="Capa de Cyber Odyssey 2099" class="miniatura-tabela">
+            </td>
+            <td><a href="lancamentos.html#destaque-mes"><strong>Cyber Odyssey 2099</strong></a></td>
+            <td>RPG de Ação</td>
+            <td class="celula-centralizada nota-alta">96%</td>
+            <td class="celula-centralizada preco-promocao">R$ 119,90</td>
+          </tr>
+          <tr>
+            <td class="celula-centralizada">
+              <img src="imagens/jogo-reino-cinzas.jpg" alt="Capa de Reino das Cinzas" class="miniatura-tabela">
+            </td>
+            <td><strong>Reino das Cinzas</strong></td>
+            <td>Fantasia Sombria</td>
+            <td class="celula-centralizada nota-alta">94%</td>
+            <td class="celula-centralizada">R$ 149,00</td>
+          </tr>
+          <tr>
+            <td class="celula-centralizada">
+              <img src="imagens/jogo-velocidade-zero.webp" alt="Capa de Velocidade Zero" class="miniatura-tabela">
+            </td>
+            <td><strong>Velocidade Zero</strong></td>
+            <td>Corrida Futurista</td>
+            <td class="celula-centralizada">89%</td>
+            <td class="celula-centralizada preco-promocao">R$ 59,90</td>
+          </tr>
+          <tr>
+            <td class="celula-centralizada">
+              <img src="imagens/jogo-colonia-estelar.webp" alt="Capa de Colônia Estelar" class="miniatura-tabela">
+            </td>
+            <td><strong>Colônia Estelar</strong></td>
+            <td>Estratégia 4X</td>
+            <td class="celula-centralizada nota-alta">92%</td>
+            <td class="celula-centralizada">R$ 89,90</td>
+          </tr>
+          <tr>
+            <td class="celula-centralizada">
+              <img src="imagens/jogo-sombras-valkyria.png" alt="Capa de Sombras de Valkyria" class="miniatura-tabela">
+            </td>
+            <td><strong>Sombras de Valkyria</strong></td>
+            <td>Aventura Tática</td>
+            <td class="celula-centralizada">91%</td>
+            <td class="celula-centralizada preco-promocao">R$ 74,50</td>
+          </tr>
+          <tr>
+            <td class="celula-centralizada">
+              <img src="imagens/jogo-arena-tatica.png" alt="Capa de Arena Tática Pro" class="miniatura-tabela">
+            </td>
+            <td><a href="comunidade.html#torneios"><strong>Arena Tática Pro</strong></a></td>
+            <td>FPS Competitivo</td>
+            <td class="celula-centralizada nota-alta">95%</td>
+            <td class="celula-centralizada preco-promocao">Gratuito</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <hr>
+
+    <section id="galeria">
+      <h2>Seleção Indie em Destaque</h2>
+      <h3>Clássicos modernos criados por estúdios independentes</h3>
+      <p>
+        Clique na capa de <strong>Pixel Dungeon IX</strong> para conferir o calendário de atualizações ou explore
+        <strong>Horizonte Azul</strong>, nossa indicação de exploração marítima.
+      </p>
+      <!-- Segunda imagem como link -->
+      <p>
+        <a href="lancamentos.html#calendario">
+          <img src="imagens/jogo-pixel-dungeon.webp" alt="Capa do jogo indie Pixel Dungeon IX" class="capa-jogo">
+        </a>
+        <img src="imagens/jogo-horizonte-azul.jpg" alt="Capa do jogo de exploracao Horizonte Azul" class="capa-jogo">
+      </p>
+    </section>
+
+    <hr>
+
+    <section id="generos">
+      <h2>Gêneros e Subgêneros</h2>
+      <p>Nosso catálogo é organizado em categorias principais com <u>subgêneros especializados</u>:</p>
+      <!-- Lista aninhada com 2 niveis e pelo menos 5 itens no nivel principal -->
+      <ul class="lista-jogos">
+        <li>
+          <strong>RPG &amp; Aventura</strong>
+          <ul>
+            <li>Mundo aberto futurista</li>
+            <li>Fantasia sombria</li>
+            <li>RPG tático por turnos</li>
+          </ul>
+        </li>
+        <li>
+          <strong>Ação &amp; Competitivo</strong>
+          <ul>
+            <li>FPS tático em equipe</li>
+            <li>Batalha em arena</li>
+          </ul>
+        </li>
+        <li><strong>Estratégia 4X e Gestão</strong></li>
+        <li><strong>Corrida e Simulação</strong></li>
+        <li><strong>Indie e Roguelike Retrô</strong></li>
+      </ul>
+      <p><a href="#topo" class="link-topo">&uarr; Voltar ao topo</a></p>
+    </section>
+  </main>
+
+  <footer id="rodape">
+    <p>
+      &copy; 2026 VaporPlay&reg; &amp; Comunidade Gamer&trade;. Todos os direitos reservados.<br>
+      Desenvolvido por <strong>João Vinícius</strong> &mdash; Trabalho acadêmico de HTML e CSS básicos.
+    </p>
+  </footer>
+</body>
+</html>

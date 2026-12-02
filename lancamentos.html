@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Próximos Lançamentos &mdash; VaporPlay</title>
+  <link rel="icon" href="imagens/favicon.ico" type="image/x-icon">
+  <link rel="stylesheet" href="estilos.css">
+</head>
+<body id="topo">
+  <header id="cabecalho">
+    <p>
+      <a href="index.html">
+        <img src="imagens/logo-vaporplay.svg" alt="Logotipo oficial do portal VaporPlay" class="logo-portal">
+      </a>
+    </p>
+    <h1>Calendário de Lançamentos</h1>
+    <p class="subtitulo-secao">Acompanhe as estreias confirmadas, expansões e testes abertos de 2026.</p>
+  </header>
+
+  <nav id="menu-principal">
+    <p>
+      <a href="index.html">Início</a> |
+      <a href="catalogo.html">Catálogo</a> |
+      <a href="lancamentos.html">Lançamentos</a> |
+      <a href="comunidade.html">Comunidade</a> |
+      <a href="sobre.html">Sobre</a>
+    </p>
+  </nav>
+
+  <nav id="menu-secoes">
+    <p>
+      Nesta página:
+      <a href="#destaque-mes">Destaque do Mês</a> &bull;
+      <a href="#calendario">Calendário Trimestral</a> &bull;
+      <a href="#contagem">Contagem Regressiva</a>
+    </p>
+  </nav>
+
+  <main>
+    <section id="destaque-mes">
+      <h2>Destaque do Mês</h2>
+      <h3><span class="selo-novo">Estreia</span> Cyber Odyssey 2099: Expansão Neotóquio</h3>
+      <p>
+        A primeira grande expansão de <strong>Cyber Odyssey 2099</strong> adiciona um distrito vertical inteiro,
+        <em>novas missões cooperativas</em> e trilha sonora original.<br>
+        Quem já possui o jogo base recebe acesso antecipado de 48 horas.
+      </p>
+      <p>
+        <img src="imagens/jogo-cyber-odyssey.jpg" alt="Arte promocional da expansao de Cyber Odyssey 2099" class="capa-jogo">
+      </p>
+    </section>
+
+    <hr>
+
+    <section id="calendario">
+      <h2>Calendário Trimestral (Colspan &amp; Rowspan)</h2>
+      <p>Programação oficial de lançamentos agrupada por mês e plataforma:</p>
+
+      <!-- Tabela 2: uso de colspan, rowspan e vertical-align -->
+      <table class="tabela-colapsada">
+        <thead>
+          <tr>
+            <th colspan="4">Estreias Confirmadas &mdash; 2º Semestre de 2026</th>
+          </tr>
+          <tr>
+            <th>Mês</th>
+            <th>Título</th>
+            <th>Plataforma</th>
+            <th>Status</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td rowspan="2" class="celula-centralizada celula-topo"><strong>Outubro</strong></td>
+            <td>Cyber Odyssey 2099: Neotóquio</td>
+            <td>PC &amp; Console</td>
+            <td class="selo-novo celula-centralizada">Pré-venda</td>
+          </tr>
+          <tr>
+            <td>Pixel Dungeon IX: Abismo</td>
+            <td>PC (Windows &amp; Linux)</td>
+            <td class="celula-centralizada">Demo disponível</td>
+          </tr>
+          <tr>
+            <td rowspan="2" class="celula-centralizada celula-topo"><strong>Novembro</strong></td>
+            <td>Sombras de Valkyria II</td>
+            <td>PC</td>
+            <td class="celula-centralizada">Beta fechado</td>
+          </tr>
+          <tr>
+            <td>Horizonte Azul: Ilhas Perdidas</td>
+            <td>PC &amp; Portáteis</td>
+            <td class="celula-centralizada">Em testes</td>
+          </tr>
+          <tr>
+            <td class="celula-centralizada"><strong>Dezembro</strong></td>
+            <td colspan="2">Festival de Inverno VaporPlay &mdash; Ofertas em todo o <a href="catalogo.html#ofertas">Catálogo</a></td>
+            <td class="preco-promocao celula-centralizada">Confirmado</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <hr>
+
+    <section id="contagem">
+      <h2>Contagem Regressiva dos Mais Aguardados</h2>
+      <p>Lista ordenada com numeração invertida (<code>reversed</code>) e valor personalizado:</p>
+      <!-- Lista ordenada com reversed e start/value -->
+      <ol reversed start="5">
+        <li><strong>Horizonte Azul: Ilhas Perdidas</strong> &mdash; Nova frota e clima dinâmico.</li>
+        <li><strong>Pixel Dungeon IX: Abismo</strong> &mdash; Modo cooperativo local.</li>
+        <li><strong>Velocidade Zero: Circuito Solar</strong> &mdash; Seis pistas inéditas.</li>
+        <li><strong>Sombras de Valkyria II</strong> &mdash; Campanha tática de 40 horas.</li>
+        <li value="1"><strong>Cyber Odyssey 2099: Neotóquio</strong> &mdash; O lançamento mais aguardado do ano.</li>
+      </ol>
+      <p><a href="#topo" class="link-topo">&uarr; Voltar ao topo</a></p>
+    </section>
+  </main>
+
+  <footer id="rodape">
+    <p>
+      &copy; 2026 VaporPlay&reg; &amp; Comunidade Gamer&trade;. Todos os direitos reservados.<br>
+      Desenvolvido por <strong>João Vinícius</strong> &mdash; Trabalho acadêmico de HTML e CSS básicos.
+    </p>
+  </footer>
+</body>
+</html>
